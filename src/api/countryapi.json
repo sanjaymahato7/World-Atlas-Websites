@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "countryName": "Japan",
+    "capital": "Tokyo",
+    "population": "125 million",
+    "interestingFact": "Japan has more vending machines than any other country, around 4 million."
+  },
+  {
+    "id": 2,
+    "countryName": "Australia",
+    "capital": "Canberra",
+    "population": "26 million",
+    "interestingFact": "Australia is home to more kangaroos than humans."
+  },
+  {
+    "id": 3,
+    "countryName": "Canada",
+    "capital": "Ottawa",
+    "population": "39 million",
+    "interestingFact": "Canada has the longest coastline in the world."
+  },
+  {
+    "id": 4,
+    "countryName": "Brazil",
+    "capital": "Brasília",
+    "population": "203 million",
+    "interestingFact": "Brazil is the only country in South America that speaks Portuguese."
+  },
+  {
+    "id": 5,
+    "countryName": "India",
+    "capital": "New Delhi",
+    "population": "1.43 billion",
+    "interestingFact": "India is the birthplace of chess, yoga, and the number zero."
+  },
+  {
+    "id": 6,
+    "countryName": "Egypt",
+    "capital": "Cairo",
+    "population": "112 million",
+    "interestingFact": "The Great Pyramid of Giza is the only surviving Wonder of the Ancient World."
+  },
+  {
+    "id": 7,
+    "countryName": "Russia",
+    "capital": "Moscow",
+    "population": "144 million",
+    "interestingFact": "Russia is so large it spans 11 time zones."
+  },
+  {
+    "id": 8,
+    "countryName": "France",
+    "capital": "Paris",
+    "population": "65 million",
+    "interestingFact": "The Eiffel Tower can grow up to 15 cm taller in summer due to heat expansion."
+  },
+  {
+    "id": 9,
+    "countryName": "South Africa",
+    "capital": "Pretoria, Cape Town, Bloemfontein",
+    "population": "62 million",
+    "interestingFact": "South Africa has three official capitals, a unique arrangement worldwide."
+  },
+  {
+    "id": 10,
+    "countryName": "China",
+    "capital": "Beijing",
+    "population": "1.41 billion",
+    "interestingFact": "China is home to the world's longest wall, the Great Wall of China, stretching over 21,000 km."
+  },
+  {
+    "id": 11,
+    "countryName": "Nepal",
+    "capital": "Kathmandu",
+    "population": "30 million",
+    "interestingFact": "Nepal is home to Mount Everest, the world’s highest peak."
+  }
+]

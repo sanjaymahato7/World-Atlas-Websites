@@ -1,0 +1,17 @@
+[
+    {
+        "icons":"FaPhone",
+        "title":"Find us",
+        "details":"Rautahat Nepal"
+    },
+    {
+        "icons":"IoIosContact",
+        "title":"Call us",
+        "details":"Kathmandu,district"
+    },
+    {
+        "icons":"FaLocationDot",
+        "title":"Mail us",
+        "details":"country,nepal"
+    }
+]
